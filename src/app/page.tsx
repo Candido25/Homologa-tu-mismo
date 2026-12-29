@@ -45,6 +45,7 @@ export default function Home() {
               <Link className="button" href="/diagnostico">
                 Descubrir qué trámite necesito
               </Link>
+              <Link className="button button-secondary" href="/profesiones">Consultar mi título peruano</Link>
               <a className="button button-secondary" href="#como-funciona">
                 Ver cómo funciona
               </a>
